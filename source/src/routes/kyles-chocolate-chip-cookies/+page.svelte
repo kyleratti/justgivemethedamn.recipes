@@ -64,10 +64,6 @@
 	</div>
 </div>
 
-<div class="bg-slate-50 border border-slate-200 rounded-md mb-4">
-	<RecipeTime prepTimeMinutes={recipe.prepTimeMinutes} cookTimeMinutes={recipe.cookTimeMinutes} />
-</div>
-
 <div class="bg-slate-50 scroll-mt-16 border border-slate-200 rounded-md md:p-8 p-4 mb-4" id="ingredients">
 	<IngredientsList ingredients={recipe.ingredients} />
 </div>
