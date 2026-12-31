@@ -72,7 +72,7 @@
 			{ description: "Apply a light layer of ground sea salt to the baking sheets." },
 			{ description: "Roll 2-3 tablespoons of dough into balls and place on baking sheets." },
 			{ description: "Press an indent into the top of each ball of dough." },
-			{ description: "Apply a very light layer of ground seat salt to the top of cookies." },
+			{ description: "Apply a very light layer of ground sea salt to the top of cookies." },
 			{
 				description:
 					"Bake for about 7-10 minutes. Take them out when the outer edges are just barely starting to brown.",
