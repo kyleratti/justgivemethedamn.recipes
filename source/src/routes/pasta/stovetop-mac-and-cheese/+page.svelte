@@ -1,9 +1,9 @@
 <script lang="ts">
-	import type { CookingRecipe } from "$lib/types";
+	import type { CookingRecipe } from "#lib/types";
 	import IngredientsList from "$components/IngredientsList.svelte";
 	import RecipeTime from "$components/RecipeTime.svelte";
 	import StepsList from "$components/StepsList.svelte";
-	import { createTitle } from "$lib/titleUtil";
+	import { createTitle } from "#lib/titleUtil.ts";
 	import Fraction from "fraction.js";
 	import RecipeNote from "$components/RecipeNote.svelte";
 

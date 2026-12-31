@@ -1,29 +1,33 @@
 <script lang="ts">
-	import type { ExactIngredient, IngredientUnit } from "$lib/types";
+	import type { ExactIngredient, IngredientUnit } from "#lib/types";
 	import Fraction from "fraction.js";
 
-	export let unit: IngredientUnit;
-	export let quantity: ExactIngredient["quantity"];
+	type Props = {
+		unit: IngredientUnit;
+		quantity: ExactIngredient["quantity"];
+	};
 
-	const quantityAsFraction = new Fraction(quantity).toFraction(true);
+	const props: Props = $props();
+
+	const quantityAsFraction = $derived(new Fraction(props.quantity).toFraction(true));
 </script>
 
-{#if unit === "pound"}
+{#if props.unit === "pound"}
 	{quantityAsFraction} <abbr title="pound">lb</abbr>
-{:else if unit === "ounce"}
+{:else if props.unit === "ounce"}
 	{quantityAsFraction} <abbr title="ounce">oz</abbr>
-{:else if unit === "gram"}
+{:else if props.unit === "gram"}
 	{quantityAsFraction} <abbr title="gram">g</abbr>
-{:else if unit === "milliliter"}
+{:else if props.unit === "milliliter"}
 	{quantityAsFraction} <abbr title="milliliter">mL</abbr>
-{:else if unit === "teaspoon"}
+{:else if props.unit === "teaspoon"}
 	{quantityAsFraction} <abbr title="teaspoon">tsp</abbr>
-{:else if unit === "tablespoon"}
+{:else if props.unit === "tablespoon"}
 	{quantityAsFraction} <abbr title="tablespoon">tbsp</abbr>
-{:else if unit === "can"}
-	{quantityAsFraction} {quantity === 1 ? "can" : "cans"}
-{:else if unit === "item"}
+{:else if props.unit === "can"}
+	{quantityAsFraction} {props.quantity === 1 ? "can" : "cans"}
+{:else if props.unit === "item"}
 	{quantityAsFraction}
 {:else}
-	{quantityAsFraction} {unit}
+	{quantityAsFraction} {props.unit}
 {/if}

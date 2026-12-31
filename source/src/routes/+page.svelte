@@ -1,5 +1,5 @@
 <script>
-	import { createTitle } from "$lib/titleUtil";
+	import { createTitle } from "#lib/titleUtil.ts";
 	import githubLogo from "$img/github-mark.svg";
 </script>
 
@@ -21,7 +21,11 @@
 </p>
 
 <p class="my-2 text-sm italic">
-	This is an open source code project. You can contribute on <a class="whitespace-nowrap inline-flex align-middle items-center" href="https://github.com/kyleratti/justgivemethedamn.recipes" target="_blank">
-			<img src={githubLogo} alt="GitHub logo" class="inline h-4 w-4 mr-1" /> GitHub.
-		</a>
+	This is an open source code project. You can contribute on <a
+		class="inline-flex items-center align-middle whitespace-nowrap"
+		href="https://github.com/kyleratti/justgivemethedamn.recipes"
+		target="_blank"
+	>
+		<img src={githubLogo} alt="GitHub logo" class="mr-1 inline h-4 w-4" /> GitHub.
+	</a>
 </p>

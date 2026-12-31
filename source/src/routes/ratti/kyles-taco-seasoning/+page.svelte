@@ -2,8 +2,8 @@
 	import IngredientsList from "$components/IngredientsList.svelte";
 	import RecipeTime from "$components/RecipeTime.svelte";
 	import StepsList from "$components/StepsList.svelte";
-	import { createTitle } from "$lib/titleUtil";
-	import type { Contributor, CookingRecipe } from "$lib/types";
+	import { createTitle } from "#lib/titleUtil.ts";
+	import type { Contributor, CookingRecipe } from "#lib/types";
 	import Fraction from "fraction.js";
 	import RecipeNote from "$components/RecipeNote.svelte";
 

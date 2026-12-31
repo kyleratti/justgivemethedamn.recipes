@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Ingredient } from "$lib/types";
+	import type { Ingredient } from "#lib/types";
 	import CheckableIngredient from "$components/CheckableIngredient.svelte";
 
 	export let ingredients: Ingredient[] = [];

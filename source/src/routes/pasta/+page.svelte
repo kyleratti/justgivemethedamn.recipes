@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { createTitle } from "$lib/titleUtil";
+	import { createTitle } from "#lib/titleUtil.ts";
 
 	const links: Array<{ href: string; label: string }> = [
 		{

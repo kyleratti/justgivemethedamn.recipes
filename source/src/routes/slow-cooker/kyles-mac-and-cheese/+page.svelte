@@ -1,9 +1,9 @@
 <script lang="ts">
-	import type { Contributor, CookingRecipe } from "$lib/types";
+	import type { Contributor, CookingRecipe } from "#lib/types";
 	import IngredientsList from "$components/IngredientsList.svelte";
 	import RecipeTime from "$components/RecipeTime.svelte";
 	import StepsList from "$components/StepsList.svelte";
-	import { createTitle } from "$lib/titleUtil";
+	import { createTitle } from "#lib/titleUtil.ts";
 	import RecipeNote from "$components/RecipeNote.svelte";
 
 	const contributors: Contributor[] = [
@@ -77,14 +77,14 @@
 	This is a very "heavy" meal and is very filling. I recommend serving this as a side dish.
 </RecipeNote>
 
-<div class="bg-slate-50 border border-slate-200 rounded-md mb-4">
+<div class="mb-4 rounded-md border border-slate-200 bg-slate-50">
 	<RecipeTime prepTimeMinutes={recipe.prepTimeMinutes} cookTimeMinutes={recipe.cookTimeMinutes} />
 </div>
 
-<div class="bg-slate-50 border border-slate-200 rounded-md md:p-8 p-4 mb-4">
+<div class="mb-4 rounded-md border border-slate-200 bg-slate-50 p-4 md:p-8">
 	<IngredientsList ingredients={recipe.ingredients} />
 </div>
 
-<div class="bg-slate-50 border border-slate-200 rounded-md md:p-8 p-4 mb-4">
+<div class="mb-4 rounded-md border border-slate-200 bg-slate-50 p-4 md:p-8">
 	<StepsList steps={recipe.steps} />
 </div>

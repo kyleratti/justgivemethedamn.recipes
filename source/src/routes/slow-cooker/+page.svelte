@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { createTitle } from "$lib/titleUtil";
+	import { createTitle } from "#lib/titleUtil.ts";
 
 	//
 </script>
@@ -12,9 +12,9 @@
 
 <ul class="list-inside list-disc">
 	<li class="my-2 md:my-1">
-		<a href="/slow-cooker/kyles-mac-and-cheese" class="text-blue-500 hover:underline"
-			>Kyle's Mac and Cheese</a
-		>
+		<a href="/slow-cooker/kyles-mac-and-cheese" class="text-blue-500 hover:underline">
+			Kyle's Mac and Cheese
+		</a>
 	</li>
 	<li class="my-2 md:my-1">
 		<a href="/slow-cooker/tuscan-chicken" class="text-blue-500 hover:underline">Tuscan Chicken</a>

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { createTitle } from "$lib/titleUtil";
+	import { createTitle } from "#lib/titleUtil.ts";
 </script>
 
 <svelte:head>
@@ -10,8 +10,8 @@
 
 <ul class="list-inside list-disc">
 	<li class="my-2 md:my-1">
-		<a href="/seafood/thai-coconut-curry-salmon" class="text-blue-500 hover:underline"
-			>Thai Coconut Curry Salmon</a
-		>
+		<a href="/seafood/thai-coconut-curry-salmon" class="text-blue-500 hover:underline">
+			Thai Coconut Curry Salmon
+		</a>
 	</li>
 </ul>

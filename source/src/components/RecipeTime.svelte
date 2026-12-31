@@ -1,7 +1,11 @@
 <script lang="ts">
-	export let prepTimeMinutes: number;
-	export let cookTimeMinutes: number;
-	export let inline: boolean = false;
+	type Props = {
+		prepTimeMinutes: number;
+		cookTimeMinutes: number;
+		inline: boolean;
+	};
+
+	const { prepTimeMinutes, cookTimeMinutes, inline }: Props = $props();
 
 	function* generateHumanReadableTimeFromMinutes(minutes: number) {
 		const hours = Math.floor(minutes / 60);

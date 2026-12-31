@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { ExactIngredient, Ingredient, IngredientUnit } from "$lib/types";
+	import type { ExactIngredient, Ingredient, IngredientUnit } from "#lib/types";
 	import InlineIngredientUnit from "$components/InlineIngredientUnit.svelte";
-	import { exhaustiveCheck } from "$lib/patternMatch";
-  import CheckableInlineItem from "$components/CheckableInlineItem.svelte";
+	import { exhaustiveCheck } from "#lib/patternMatch.ts";
+	import CheckableInlineItem from "$components/CheckableInlineItem.svelte";
 
 	export let ingredient: Ingredient = {} as Ingredient;
 

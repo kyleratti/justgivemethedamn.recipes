@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { classes } from "$lib/classesUtil";
+	import { classes } from "#lib/classesUtil.ts";
 
-	let isMenuOpen = false;
+	let isMenuOpen = $state(false);
 
 	const toggleMenu = () => {
 		isMenuOpen = !isMenuOpen;
@@ -23,20 +23,20 @@
 				</li>
 				<li class="mx-2 rounded-xs border border-gray-500 bg-gray-50 px-2">
 					<a href="/seafood" class="font-bold text-slate-800 hover:text-slate-600">
-						Seafood Recipes</a
-					>
+						Seafood Recipes
+					</a>
 				</li>
 				<li class="mx-2 rounded-xs border border-gray-500 bg-gray-50 px-2">
-					<a href="/slow-cooker" class=" font-bold text-slate-800 hover:text-slate-600"
-						>Slow Cooker Recipes</a
-					>
+					<a href="/slow-cooker" class=" font-bold text-slate-800 hover:text-slate-600">
+						Slow Cooker Recipes
+					</a>
 				</li>
 			</ul>
 		</div>
 		<div class="inline-block md:hidden">
 			<button
 				class="flex items-center rounded-xs border border-black px-3 py-2 text-slate-800 hover:border-gray-500 hover:text-gray-500"
-				on:click={toggleMenu}
+				onclick={toggleMenu}
 			>
 				<svg class="h-3 w-3 fill-current" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
 					<title>Menu</title>
@@ -58,30 +58,38 @@
 			<li class="my-2">
 				<a
 					href="/pasta"
-					on:click={toggleMenu}
-					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500">Pasta Recipes</a
+					onclick={toggleMenu}
+					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500"
 				>
+					Pasta Recipes
+				</a>
 			</li>
 			<li class="my-2">
 				<a
 					href="/ratti"
-					on:click={toggleMenu}
-					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500">Ratti Recipes</a
+					onclick={toggleMenu}
+					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500"
 				>
+					Ratti Recipes
+				</a>
 			</li>
 			<li class="my-2">
 				<a
 					href="/seafood"
-					on:click={toggleMenu}
-					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500">Seafood Recipes</a
+					onclick={toggleMenu}
+					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500"
 				>
+					Seafood Recipes
+				</a>
 			</li>
 			<li class="my-2">
 				<a
 					href="/slow-cooker"
-					on:click={toggleMenu}
-					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500">Slow Cooker Recipes</a
+					onclick={toggleMenu}
+					class="px-2 py-1 font-bold text-slate-800 hover:text-gray-500"
 				>
+					Slow Cooker Recipes
+				</a>
 			</li>
 		</ul>
 	</div>

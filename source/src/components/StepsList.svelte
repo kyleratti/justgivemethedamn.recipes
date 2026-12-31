@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { RecipeStep } from "$lib/types";
+	import type { RecipeStep } from "#lib/types";
 	import CheckableInlineItem from "$components/CheckableInlineItem.svelte";
 
 	export let steps: RecipeStep[] = [];
@@ -13,9 +13,9 @@
 
 	<ol class="list-inside list-decimal">
 		{#each steps as step, i}
-			<ol class="not-last:my-4 text-lg">
+			<ol class="text-lg not-last:my-4">
 				<CheckableInlineItem name={"steps-list--" + i} hideCheckbox>
-					{i+1}. {step.description}
+					{i + 1}. {step.description}
 
 					{#if step.notes}
 						<p class="ml-4"><em>{step.notes}</em></p>

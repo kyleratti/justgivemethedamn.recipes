@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { createTitle } from "$lib/titleUtil";
+	import { createTitle } from "#lib/titleUtil.ts";
 </script>
 
 <svelte:head>
@@ -12,21 +12,22 @@
 
 <ul class="list-inside list-disc">
 	<li class="my-2 md:my-1">
-		<a href="/ratti/chris-caramel-bars" class="text-blue-500 hover:underline">Chris' Caramel Bars</a
-		>
+		<a href="/ratti/chris-caramel-bars" class="text-blue-500 hover:underline">
+			Chris' Caramel Bars
+		</a>
 	</li>
 	<li class="my-2 md:my-1">
 		<a href="/ratti/chris-salsa" class="text-blue-500 hover:underline">Chris' Salsa</a>
 	</li>
 	<li class="my-2 md:my-1">
-		<a href="/ratti/grandma-wests-baked-beans" class="text-blue-500 hover:underline"
-			>Grandma West's Baked Beans</a
-		>
+		<a href="/ratti/grandma-wests-baked-beans" class="text-blue-500 hover:underline">
+			Grandma West's Baked Beans
+		</a>
 	</li>
 	<li class="my-2 md:my-1">
-		<a href="/ratti/laurens-chicken-pot-pie" class="text-blue-500 hover:underline"
-			>Lauren's Chicken Pot Pie</a
-		>
+		<a href="/ratti/laurens-chicken-pot-pie" class="text-blue-500 hover:underline">
+			Lauren's Chicken Pot Pie
+		</a>
 	</li>
 	<li class="my-2 md:my-1">
 		<a href="/ratti/kyles-chicken-brine" class="text-blue-500 hover:underline">
